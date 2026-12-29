@@ -69,4 +69,4 @@
 
 - 进行中比赛的官方规则通常禁止公开代码或测试数据；本页只保留**方法摘要与成绩**，不复述实现细节。
 - 历史赛题的成绩以当时平台页面为准；复现结果可能因环境与随机种子略有差异。
-- 更多主页项目见 [@lgdlxh](https://github.com/lgdlxh)。
+- 更多主页项目见 [@lgdlxh](https://github.com/lgdlxh) · 个人站：[lgdlxh.github.io](https://lgdlxh.github.io) · 小游戏：[2048-minimal](https://lgdlxh.github.io/2048-minimal/)
